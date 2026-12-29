@@ -6,11 +6,13 @@ const HOST_KEY = process.env.FLINT_HOST_KEY || "12345";
 const TURN = [
   {
     urls: [
-      "turn:38.191.156.23:3478?transport=udp",
-      "turn:38.191.156.23:3478?transport=tcp",
+      "turn:global.relay.metered.ca:80",
+      "turn:global.relay.metered.ca:80?transport=tcp",
+      "turn:global.relay.metered.ca:443",
+      "turns:global.relay.metered.ca:443?transport=tcp",
     ],
-    username: process.env.FLINT_TURN_USER || "YOUR_TURN_USERNAME",
-    credential: process.env.FLINT_TURN_PASSWORD || "YOUR_TURN_PASSWORD",
+    username: "f5a596130ecb46d39119d074",
+    credential: "osyWy+J93cIC/uJh",
   },
 ];
 
