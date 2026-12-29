@@ -1,0 +1,7 @@
+{
+  "name": "flint-signal",
+  "private": true,
+  "scripts": {
+    "start": "node signal-server.mjs"
+  }
+}
